@@ -1,0 +1,94 @@
+/** FONTS **/
+@font-face {
+  font-family: "Open Sans";
+  src: url("../fonts/OpenSans-VariableFont_wdth,wght.ttf") format('truetype');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/** BASE **/
+:root {
+  --link-color: #0d6efd;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  margin: 0;
+}
+
+a {
+  color: var(--link-color);
+}
+
+input {
+  font-family: inherit;
+  font-size: 0.8em;
+  padding: 0.4em;
+}
+input[type="radio"] {
+  min-width: initial;
+}
+
+/** STYLES **/
+.tac {
+  text-align: center;
+}
+
+/** COMPONENTS **/
+.btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: inherit;
+  display: inline-block;
+}
+
+.cont {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.header__row-1 {
+  padding-top: .4rem;
+  padding-right: .4rem;
+  padding-bottom: .4rem;
+  padding-left: .4rem;
+  font-size: 13px;
+}
+.header__row-1 a {
+  text-decoration: none;
+  color: inherit;
+}
+.header__row-1__col-right {
+  float: right;
+}
+.header__row-1__col-right a {
+  display: inline-block;
+  margin-left: 1rem;
+}
+
+.main {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.card {
+  padding-top: 1rem;
+  padding-right: 1rem;
+  padding-bottom: 1rem;
+  padding-left: 1rem;
+  background-color: #ccc;
+}
+.card__body {
+  padding-top: 1rem;
+  padding-right: 1rem;
+  padding-bottom: 1rem;
+  padding-left: 1rem;
+}
