@@ -93,6 +93,10 @@ input[type="radio"] {
   padding-left: 1rem;
 }
 
+.tst {
+  display: flex;
+}
+
 .note-box {
   padding-top: 1rem;
   padding-right: 1rem;
@@ -103,7 +107,14 @@ input[type="radio"] {
   margin-right: .5rem;
   margin-bottom: .5rem;
   margin-left: .5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 .note-box--mr-0 {
   margin-right: 0;
+}
+.note-box__title {
+  font-weight: 600;
+  grid-column: span 2;
+  text-align: center;
 }
